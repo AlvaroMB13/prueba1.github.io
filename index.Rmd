@@ -2,12 +2,19 @@
 title: "index"
 author: "Alvaro"
 date: "2026-12-06"
-output: html_document
+output:
+  github_document:
+    html_preview: FALSE
+  html_document:
+    toc: TRUE
+    number_sections: TRUE
 ---
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE)
 ```
+
+maradowna
 
 ## R Markdown
 
